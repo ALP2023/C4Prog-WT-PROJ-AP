@@ -200,6 +200,60 @@ p {
     color: white;
 }
 
+#showMoreContent5 {
+    display: none;
+}
+
+#showMoreButton5 {
+    background-color: #0F766E;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    outline: none;
+}
+
+#showMoreButton5:hover {
+    background-color: #1D4ED8;
+    color: white;
+}
+
+#showMoreContent6 {
+    display: none;
+}
+
+#showMoreButton6 {
+    background-color: #0F766E;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    outline: none;
+}
+
+#showMoreButton6:hover {
+    background-color: #1D4ED8;
+    color: white;
+}
+
+#showMoreContent7 {
+    display: none;
+}
+
+#showMoreButton7 {
+    background-color: #0F766E;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    outline: none;
+}
+
+#showMoreButton7:hover {
+    background-color: #1D4ED8;
+    color: white;
+}
+
 .pdf-link {
     color: blue;
     text-decoration: underline;
