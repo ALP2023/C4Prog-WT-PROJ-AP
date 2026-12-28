@@ -319,3 +319,13 @@ p {
         margin-top: 50px;
     }
 }
+/* Full-page background for About page */
+html.about-page {
+    min-height: 100%;
+    background: url('../img/columnar-basalt.jpg') center center / cover no-repeat fixed;
+}
+
+html.about-page body {
+    min-height: 100vh;
+    background: transparent;
+}
